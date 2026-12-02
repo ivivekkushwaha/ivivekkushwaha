@@ -57,8 +57,8 @@ Chat with your codebase using AI, with bring-your-own-key support so users pick 
 
 ## Certifications
 
-- **Microsoft Certified: Azure Fundamentals (AZ-900)** — [View credential]([YOUR_CREDENTIAL_LINK](https://www.credly.com/badges/ddf520b0-975d-44b5-9f39-2c20955365ab/public_url)
-- **SAP ABAP** — [View credential]([YOUR_CREDENTIAL_LINK](https://www.credly.com/badges/8b61945d-4034-4a45-a087-64155469a03f/public_url)
+- **Microsoft Certified: Azure Fundamentals (AZ-900)** — [View credential](https://www.credly.com/badges/ddf520b0-975d-44b5-9f39-2c20955365ab/public_url)
+- **SAP ABAP** — [View credential](https://www.credly.com/badges/8b61945d-4034-4a45-a087-64155469a03f/public_url)
 - **Programming in Java(infosys springboard)** — [View credential](YOUR_CREDENTIAL_LINK)
 
 ---
