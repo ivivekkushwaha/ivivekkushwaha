@@ -1,35 +1,64 @@
-# Hi 👋, I'm Vivek Kushwaha
+<h1 align="center">Vivek Kushwaha</h1>
+<h3 align="center">Java Backend Developer · Spring Boot · Microservices</h3>
 
-### Backend Developer | Java & Spring Boot | Final-year B.Tech CSE
+<p align="center">
+  Final-year B.Tech CSE student at Technocrats Institute of Technology, Bhopal.<br>
+  I build backend systems with Java and Spring Boot, and I'm looking for backend / SDE roles and internships.
+</p>
 
-- 🎓 Final-year CS student at Technocrats Institute of Technology, Bhopal
-- ⚙️ Building backend systems with Java, Spring Boot, and microservices
-- 🔭 Interested in distributed systems, observability, and AI-powered developer tools
-- 💼 Looking for backend / SDE roles and internships
+<p align="center">
+  <a href="https://www.linkedin.com/in/ivivekkushwaha"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://vivek-portfolio-silk.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-## 🌐 Socials
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+## About
 
-## 💻 Tech Stack
+- 🎓 Final-year B.Tech Computer Science student (2023–2027)
+- ⚙️ Designing REST APIs and microservices with Spring Boot, with a focus on authentication, service-to-service communication and event-driven systems
+- 🔭 Interested in distributed systems, observability and AI-powered developer tools
+- 📫 Open to Java backend internships and fresher SDE roles
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+## Tech Stack
 
-Or use one icon row:
+| | |
+|---|---|
+| **Languages** | ![Java](https://skillicons.dev/icons?i=java) |
+| **Backend** | ![Spring](https://skillicons.dev/icons?i=spring) |
+| **Databases** | ![MySQL](https://skillicons.dev/icons?i=mysql,mongodb,postgres) |
+| **Messaging & Caching** | ![Kafka](https://skillicons.dev/icons?i=kafka,redis) |
+| **Frontend** | ![React](https://skillicons.dev/icons?i=react) |
+| **Tools** | ![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,idea) |
 
-[![Skills](https://skillicons.dev/icons?i=java,spring,react,mysql,postgres,docker,kafka,redis,git,github,aws,postman)](https://skillicons.dev)
+## Featured Projects
 
-## 🚀 Featured Projects
+### 🏠 [Rentaura](https://github.com/ivivekkushwaha/REPO_NAME)
+Microservices-based room and hostel booking platform.
+- Services: service registry, API gateway, auth, property and booking
+- JWT auth with HttpOnly cookies and role-based access (guest / host / admin)
+- OpenFeign clients with token propagation between services; MySQL schema per service
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Rentaura**](LINK) | Microservices room/hostel booking platform | Java, Spring Boot, ... |
-| [**SmartOps AI**](LINK) | Distributed observability platform | Java, Spring Boot, ... |
-| [**AskMyRepo**](LINK) | Chat with your codebase using AI | Spring Boot, React, Spring AI |
+**Stack:** Java · Spring Boot · Spring Cloud Gateway · Eureka · OpenFeign · MySQL
 
-## 📊 GitHub Stats
+### 📡 [SmartOps AI](https://github.com/ivivekkushwaha/REPO_NAME)
+Distributed observability platform for monitoring services and surfacing alerts in real time.
+- Kafka event streaming between services; Eureka service discovery
+- Real-time alerts over WebSocket/STOMP
+- Gemini-powered root-cause analysis; MongoDB + MySQL for storage
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
+**Stack:** Java · Spring Boot · Kafka · MongoDB · MySQL · WebSocket/STOMP · Gemini API
+
+### 💬 [AskMyRepo](https://github.com/ivivekkushwaha/REPO_NAME) *(in progress)*
+Chat with your codebase using AI, with bring-your-own-key support so users pick their own AI provider.
+
+**Stack:** Java · Spring Boot · Spring AI · React
+
+## Certifications
+
+- Add your real certifications here, one line each, with a link to the credential.
+
+---
+
+<p align="center"><i>Always learning. Open to feedback and collaboration.</i></p>
