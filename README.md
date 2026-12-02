@@ -34,7 +34,7 @@
 
 ## Featured Projects
 
-### 🏠 [Rentaura](https://github.com/ivivekkushwaha/REPO_NAME)
+### 🏠 [Rentaura](https://github.com/ivivekkushwaha/RentAura-Microservices)
 Microservices-based room and hostel booking platform.
 - Services: service registry, API gateway, auth, property and booking
 - JWT auth with HttpOnly cookies and role-based access (guest / host / admin)
@@ -42,7 +42,7 @@ Microservices-based room and hostel booking platform.
 
 **Stack:** Java · Spring Boot · Spring Cloud Gateway · Eureka · OpenFeign · MySQL
 
-### 📡 [SmartOps AI](https://github.com/ivivekkushwaha/REPO_NAME)
+### 📡 [SmartOps AI](https://github.com/ivivekkushwaha/smartops-ai)
 Distributed observability platform for monitoring services and surfacing alerts in real time.
 - Kafka event streaming between services; Eureka service discovery
 - Real-time alerts over WebSocket/STOMP
