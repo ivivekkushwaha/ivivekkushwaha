@@ -34,7 +34,7 @@
 
 ## Featured Projects
 
-### 🔍 [AskMyRepo](https://github.com/ivivekkushwaha/askmyrepo)
+### 🔍 [AskMyRepo](https://askmyrepo.vercel.app/)
 AI codebase Q&A app for indexing GitHub repositories and answering questions with line-level source citations.
 - GitHub OAuth2 sign-in with cross-domain session cookies (`SameSite=None`, `Secure`) and per-user / global daily usage limits
 - Repository zipball ingestion with file filtering, line-chunking with overlap, and `pgvector` embeddings on Neon PostgreSQL
