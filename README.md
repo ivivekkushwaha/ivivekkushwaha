@@ -34,13 +34,13 @@
 
 ## Featured Projects
 
-### 🏠 [Rentaura](https://github.com/ivivekkushwaha/RentAura-Microservices)
-Microservices-based room and hostel booking platform.
-- Services: service registry, API gateway, auth, property and booking
-- JWT auth with HttpOnly cookies and role-based access (guest / host / admin)
-- OpenFeign clients with token propagation between services; MySQL schema per service
+### 🔍 [AskMyRepo](https://github.com/ivivekkushwaha/askmyrepo)
+AI codebase Q&A app for indexing GitHub repositories and answering questions with line-level source citations.
+- GitHub OAuth2 sign-in with cross-domain session cookies (`SameSite=None`, `Secure`) and per-user / global daily usage limits
+- Repository zipball ingestion with file filtering, line-chunking with overlap, and `pgvector` embeddings on Neon PostgreSQL
+- Gemini-powered grounded Q&A with cited file paths and line ranges; React + TypeScript + Vite frontend on Vercel
 
-**Stack:** Java · Spring Boot · Spring Cloud Gateway · Eureka · OpenFeign · MySQL
+**Stack:** Java 21 · Spring Boot · PostgreSQL (`pgvector`) · Gemini API · React · TypeScript · Vite
 
 ### 📡 [SmartOps AI](https://github.com/ivivekkushwaha/smartops-ai)
 Distributed observability platform for monitoring services and surfacing alerts in real time.
@@ -50,10 +50,13 @@ Distributed observability platform for monitoring services and surfacing alerts 
 
 **Stack:** Java · Spring Boot · Kafka · MongoDB · MySQL · WebSocket/STOMP · Gemini API
 
-### 💬 [AskMyRepo](https://github.com/ivivekkushwaha/REPO_NAME) *(in progress)*
-Chat with your codebase using AI, with bring-your-own-key support so users pick their own AI provider.
+### 🏠 [Rentaura](https://github.com/ivivekkushwaha/RentAura-Microservices)
+Microservices-based room and hostel booking platform.
+- Services: service registry, API gateway, auth, property and booking
+- JWT auth with HttpOnly cookies and role-based access (guest / host / admin)
+- OpenFeign clients with token propagation between services; MySQL schema per service
 
-**Stack:** Java · Spring Boot · Spring AI · React
+**Stack:** Java · Spring Boot · Spring Cloud Gateway · Eureka · OpenFeign · MySQL
 
 ## Certifications
 
